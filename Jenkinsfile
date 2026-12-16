@@ -37,6 +37,7 @@ pipeline {
                     passwordVariable: 'DOCKERHUB_TOKEN'
                 )]) {
                     script {
+                        env.DOCKERHUB_REPO = params.DOCKERHUB_REPO
                         if (isUnix()) {
                             sh '''
                                 set +x
