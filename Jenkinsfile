@@ -4,7 +4,7 @@ pipeline {
     parameters {
         string(
             name: 'DOCKERHUB_REPO',
-            defaultValue: '',
+            defaultValue: 'rakshith2886/jkn',
             description: 'Docker Hub image repository, for example username/my-app'
         )
     }
@@ -32,7 +32,7 @@ pipeline {
         stage('Build and Push') {
             steps {
                 withCredentials([usernamePassword(
-                    credentialsId: 'dockerhub-creds',
+                    credentialsId: 'dockerhub-credentials',
                     usernameVariable: 'DOCKERHUB_USERNAME',
                     passwordVariable: 'DOCKERHUB_TOKEN'
                 )]) {
