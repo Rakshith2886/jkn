@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small static site built and published with Jenkins and Docker.">
+  <title>JKN | Delivery pipeline</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f3f6fb;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+    }
+
+    main {
+      width: min(42rem, calc(100% - 3rem));
+      padding: 3rem;
+      border: 1px solid #dfe6f0;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 1rem 3rem #17203312;
+    }
+
+    .label {
+      color: #3157c8;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0.75rem 0;
+      font-size: clamp(2rem, 7vw, 3.5rem);
+      line-height: 1.1;
+    }
+
+    p {
+      color: #526078;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 0.8rem;
+      border-radius: 999px;
+      color: #17643b;
+      background: #e8f7ee;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="label">JKN delivery pipeline</span>
+    <h1>Built with Jenkins. Served by Docker.</h1>
+    <p>This starter site is packaged as an NGINX image and can be published to Docker Hub by the Jenkins pipeline.</p>
+    <span class="status">Container-ready</span>
+  </main>
+</body>
+</html>
